@@ -50,10 +50,10 @@ A liquid control system featuring:
 ![MQTT](https://img.shields.io/badge/-MQTT-660066?style=flat&logo=eclipse-mosquitto)
 ![Altium Designer](https://img.shields.io/badge/-Altium%20Designer-A5915F?style=flat&logo=altiumdesigner)
 ![SolidWorks](https://img.shields.io/badge/-SolidWorks-E2211C?style=flat&logo=dassaultsystemes)
-![Proteus](https://img.shields.io/badge/-Proteus-0070C0?style=flat)
 ![LTspice](https://img.shields.io/badge/-LTspice-FF6600?style=flat)
 ![Multisim](https://img.shields.io/badge/-Multisim-1E90FF?style=flat)
-![KiCad](https://usercontent.one/wp/www.samacsys.com/wp-content/uploads/2016/07/KiCad-Logo.svg_.png?media=1715592215)
+![KiCad](https://img.shields.io/badge/-KiCad-0E7C7B?style=flat&logo=https://upload.wikimedia.org/wikipedia/commons/3/39/KiCad_logo.svg)
+![Proteus](https://img.shields.io/badge/-Proteus-0070C0?style=flat&logo=https://upload.wikimedia.org/wikipedia/commons/2/2c/Proteus_logo.png)
 
 ### 🗄️ Databases & Backend
 ![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat&logo=firebase)
