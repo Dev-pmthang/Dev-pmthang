@@ -39,7 +39,6 @@ A liquid control system featuring:
 ### 🧩 Languages & Frameworks
 ![C](https://img.shields.io/badge/-C-00599C?style=flat&logo=c)
 ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=cplusplus)
-![C#](https://img.shields.io/badge/-C%23-239120?style=flat&logo=c-sharp)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript)
 
@@ -71,11 +70,9 @@ A liquid control system featuring:
 
 ---
 
-## 📊 Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=PhamMinhThang&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=PhamMinhThang&layout=compact&theme=tokyonight)
+📍 **Thu Duc, HCM City, Vietnam**  
 
----
-
-📍 **HCM City, Vietnam**  
-📫 Reach me at: [GitHub](https://github.com/Dev-pmthang) • [LinkedIn]([https://linkedin.com/in/PhamMinhThang](https://www.linkedin.com/in/pham-minh-thang-731125339/))
+📫 Contact
+- Email: mr.thang0811@gmail.com
+- Whatsapp: +84862114971
+- GitHub: [GitHub](https://github.com/Dev-pmthang)
