@@ -53,7 +53,7 @@ A liquid control system featuring:
 ![Proteus](https://img.shields.io/badge/-Proteus-0070C0?style=flat)
 ![LTspice](https://img.shields.io/badge/-LTspice-FF6600?style=flat)
 ![Multisim](https://img.shields.io/badge/-Multisim-1E90FF?style=flat)
-![KiCad](https://img.shields.io/badge/-KiCad-F57C00?style=flat)
+![KiCad](https://usercontent.one/wp/www.samacsys.com/wp-content/uploads/2016/07/KiCad-Logo.svg_.png?media=1715592215)
 
 ### 🗄️ Databases & Backend
 ![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat&logo=firebase)
